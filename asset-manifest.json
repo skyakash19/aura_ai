@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/aura_ai/static/css/main.3059bddb.css",
+    "main.js": "/aura_ai/static/js/main.85da91ba.js",
+    "static/js/453.c25f43ab.chunk.js": "/aura_ai/static/js/453.c25f43ab.chunk.js",
+    "static/media/gif": "/aura_ai/static/media/479cabbd9da09c9b2a7374ac9a2846f1.ecc5a4072510f099a536.gif",
+    "static/media/Aurainto.gif": "/aura_ai/static/media/Aurainto.c76ddc75f776f0c50db8.gif",
+    "static/media/aurabrain.gif": "/aura_ai/static/media/aurabrain.cf1a1424e0f3fb4f40d9.gif",
+    "static/media/devopsloading.gif": "/aura_ai/static/media/devopsloading.227ef9370d3a6aaae482.gif",
+    "static/media/AI intro.gif": "/aura_ai/static/media/AI intro.edeb75877e46e9f30c59.gif",
+    "static/media/Copilot_20250804_232258.png": "/aura_ai/static/media/Copilot_20250804_232258.ec8b2bf4c640d99f11df.png",
+    "static/media/AI-Technology-Creation-Concept.webp": "/aura_ai/static/media/AI-Technology-Creation-Concept.ba749f304557b88bc117.webp",
+    "static/media/1701859130483.png": "/aura_ai/static/media/1701859130483.014fcd01de5124acc142.png",
+    "static/media/f96fcfca-6842-4719-bb80-7b18201ed706.png": "/aura_ai/static/media/f96fcfca-6842-4719-bb80-7b18201ed706.745108de6be1871517f5.png",
+    "static/media/aura heart.gif": "/aura_ai/static/media/aura heart.013844d6a2716ff45f70.gif",
+    "static/media/Aisql.jpg": "/aura_ai/static/media/Aisql.07f7d57b01c09ad69788.jpg",
+    "static/media/loading2.gif": "/aura_ai/static/media/loading2.bf273664fabe009ec2cb.gif",
+    "static/media/0_aa8L-QTjg37pQybk.jpg": "/aura_ai/static/media/0_aa8L-QTjg37pQybk.7ed99ff1a7ad8e3934e7.jpg",
+    "static/media/robot.jpg": "/aura_ai/static/media/robot.2573e173cab0f776b047.jpg",
+    "static/media/WhatsApp Image 2025-07-30 at 18.44.55_93c29c2e.jpg": "/aura_ai/static/media/WhatsApp Image 2025-07-30 at 18.44.55_93c29c2e.ca0c027a31afb4d37be3.jpg",
+    "static/media/WhatsApp Image 2025-07-30 at 18.58.40_4b327222.jpg": "/aura_ai/static/media/WhatsApp Image 2025-07-30 at 18.58.40_4b327222.179955763b1a9e5c19b6.jpg",
+    "static/media/ai-marketing-roles.jpg": "/aura_ai/static/media/ai-marketing-roles.32ce41c29febe5361191.jpg",
+    "static/media/robotic-human-heart-futuristic-representation_23-2151681138.avif": "/aura_ai/static/media/robotic-human-heart-futuristic-representation_23-2151681138.730890661d7e80d2b76f.avif",
+    "static/media/digital-love-sparks-glowing-heart-technology-lightning_308595-3118.avif": "/aura_ai/static/media/digital-love-sparks-glowing-heart-technology-lightning_308595-3118.77c34a7298b8bd197195.avif",
+    "static/media/voice assistant.jpg": "/aura_ai/static/media/voice assistant.9c600c3570258d08bd05.jpg",
+    "static/media/light-effect-blue-border-powerpoint-background_5f41ca6844__960_540.avif": "/aura_ai/static/media/light-effect-blue-border-powerpoint-background_5f41ca6844__960_540.5e696c0e6e426fab61d0.avif",
+    "static/media/sqlworkflow.jpg": "/aura_ai/static/media/sqlworkflow.ae24a5d3b38c9fd91d83.jpg",
+    "static/media/sql.jpg": "/aura_ai/static/media/sql.d3d87aeaf1f61df65b2e.jpg",
+    "static/media/robot-lumiere-bleue-dessus_188544-22018.avif": "/aura_ai/static/media/robot-lumiere-bleue-dessus_188544-22018.2191b66b339f1468ec98.avif",
+    "index.html": "/aura_ai/index.html",
+    "main.3059bddb.css.map": "/aura_ai/static/css/main.3059bddb.css.map",
+    "main.85da91ba.js.map": "/aura_ai/static/js/main.85da91ba.js.map",
+    "453.c25f43ab.chunk.js.map": "/aura_ai/static/js/453.c25f43ab.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3059bddb.css",
+    "static/js/main.85da91ba.js"
+  ]
+}
